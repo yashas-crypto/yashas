@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Angle Adjuster",
+  "description": "Upload an image and use a prompt to change its perspective. This app uses AI to show the image from a low angle while keeping the main subject unchanged.",
+  "requestFramePermissions": []
+}
